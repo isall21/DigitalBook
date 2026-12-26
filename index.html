@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Misteri Warna Pelangi</title>
+<meta name="claude:search" content="Buku digital bergambar 24 halaman, Monster Sahabat Bumi: Misteri Hilangnya Warna Pelangi, untuk anak PAUD usia 4–6 tahun. Halaman bergaya clay 3D dibalik seperti buku ring, dan tiap halaman punya narasi, suara tokoh, dan musik berbahasa Indonesia. Flipbook, audiobook, picture book, seperti Heyzine.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light;--meja:#1f6b45;--gelap:#144a30;--kertas:#fff8e6;--tinta:#33251b;--koral:#d8402f;--kuning:#ffcf3f}
+:root[data-theme=dark]{--meja:#0f3a27;--gelap:#0a281b}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--meja:#0f3a27;--gelap:#0a281b}}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--meja);color:var(--tinta);font:18px/1.5 Nunito,"Trebuchet MS",sans-serif;overflow-x:clip}
+h1,h2,button{font-family:"Baloo 2","Trebuchet MS",sans-serif;margin:0;line-height:1.15}
+button{border:0;border-radius:99px;min-height:46px;padding:8px 18px;font-size:17px;font-weight:700;cursor:pointer;background:var(--gelap);color:#fff;touch-action:manipulation;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button:focus-visible{outline:4px solid var(--kuning);outline-offset:2px}
+button:disabled{opacity:.35;cursor:default}
+svg{display:block;fill:none;stroke:currentColor;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+main{min-height:100%;display:grid;align-content:center;justify-items:center;gap:14px;padding:14px max(12px,env(safe-area-inset-left)) 16px;--w:min(100% - 40px,1500px,max(300px,(100dvh - 112px)*16/9))}
+.buku{position:relative;width:var(--w);aspect-ratio:16/9;margin-left:8px;perspective:2600px;user-select:none;-webkit-user-select:none;touch-action:pan-y;cursor:grab}
+.buku::before{content:"";position:absolute;inset:-9px -13px -13px -9px;border-radius:14px;background:var(--koral);box-shadow:0 14px 30px #0006}
+.tumpuk{position:absolute;inset:0 -7px -7px 0;border-radius:0 10px 10px 0;background:repeating-linear-gradient(90deg,#fff8e6 0 2px,#dccfae 2px 3px)}
+.dasar,.lembar{position:absolute;inset:0}
+.dasar{background:var(--kertas) center/100% 100%;border-radius:0 8px 8px 0}
+.dasar i{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
+.lembar{transform-style:preserve-3d;display:none;pointer-events:none}
+.r{position:absolute;top:0;height:100%;transform-origin:0 50%;transform-style:preserve-3d}
+.r>b{position:absolute;inset:0 -.6px 0 0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background-repeat:no-repeat}
+.r>b.bk{transform:rotateY(180deg);background:var(--kertas)}
+.r>b>i{position:absolute;inset:0;background:#24180f;opacity:0}
+.ring{position:absolute;left:-15px;top:3%;bottom:3%;width:30px;display:flex;flex-direction:column;justify-content:space-between;z-index:5;pointer-events:none}
+.ring i{height:12px;border-radius:9px;background:linear-gradient(#fff,#aeb7c2 55%,#7d8794);box-shadow:0 2px 2px #0005}
+.mulai{position:absolute;left:50%;top:7%;transform:translateX(-50%);z-index:6;background:var(--koral);font-size:clamp(19px,2.6vw,32px);padding:.5em 1.2em;box-shadow:0 6px 0 #8f2417}
+.mulai[hidden]{display:none}
+nav{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;width:100%}
+nav .u{background:var(--kuning);color:var(--tinta);min-width:140px}
+nav output{color:#fff;font:700 17px "Baloo 2",sans-serif;min-width:64px;text-align:center}
+nav [aria-pressed=true]{background:#cdeeb0;color:var(--tinta)}
+.garis{width:var(--w);margin-top:8px;height:6px;border-radius:9px;background:var(--gelap);overflow:hidden}.garis i{display:block;height:100%;width:0;background:var(--kuning)}
+.teks{display:none;width:100%;background:var(--kertas);border-radius:20px;padding:16px 18px}
+.teks h2{font-size:26px;color:#17563a;margin-bottom:6px}.teks p{margin:0 0 8px;font-size:19px}.teks .a{background:var(--kuning);border-radius:14px;padding:8px 12px;font-weight:700;margin:0}
+@media(max-width:760px) and (orientation:portrait){main{align-content:start}.teks{display:block}nav .t{display:none}nav button{padding:8px 14px}nav .u{min-width:110px}}
+@media(max-width:760px),(max-height:480px){nav .t{display:none}main{gap:9px}}
+@media(max-height:480px){main{--w:min(100% - 40px,max(300px,(100dvh - 84px)*16/9));padding-block:8px}}
+dialog{border:0;border-radius:22px;background:var(--kertas);color:var(--tinta);padding:18px;width:min(94vw,980px);max-height:88dvh;overflow:auto}
+dialog::backdrop{background:#06180fcc}
+dialog header{display:flex;align-items:center;margin-bottom:12px}dialog h2{margin-right:auto;font-size:28px;color:#17563a}
+.kisi{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.kisi button{display:block;padding:5px 5px 7px;border-radius:14px;background:#ffeab0;color:var(--tinta);font-size:15px}
+.kisi img{width:100%;aspect-ratio:16/9;border-radius:10px;display:block;margin-bottom:4px}
+.kisi [aria-current]{background:var(--kuning);box-shadow:inset 0 0 0 3px var(--koral)}
+.sumber{font-size:15px;margin:14px 0 0}
+</style>
+</head>
+<body>
+<main>
+ <div class="buku" id="buku" role="group" aria-label="Buku cerita Misteri Hilangnya Warna Pelangi">
+  <div class="tumpuk" id="tumpuk"></div><div class="dasar" id="dasar" role="img"><i></i></div><div class="lembar" id="lembar"></div>
+  <div class="ring" id="ring"></div>
+  <button class="mulai" id="mulai">Buka buku</button>
+ </div>
+ <div class="garis"><i id="garis"></i></div>
+ <nav>
+  <button id="mundur" aria-label="Halaman sebelumnya"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg></button>
+  <button class="u" id="putar"></button>
+  <button id="maju" aria-label="Halaman berikutnya"><svg width="22" height="22" viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button>
+  <output id="nomor">1 / 24</output>
+  <button id="oto" aria-pressed="false" aria-label="Balik halaman otomatis"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2 6M20 5v6h-6"/></svg><span class="t">Balik otomatis</span></button>
+  <button id="daftar" aria-label="Daftar halaman"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg><span class="t">Halaman</span></button>
+  <button id="penuh" aria-label="Layar penuh"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+ </nav>
+ <section class="teks" id="teks" aria-live="polite"></section>
+</main>
+<dialog id="dlg" aria-labelledby="dj"><header><h2 id="dj">Pilih halaman</h2><button id="tutup">Tutup</button></header><div class="kisi" id="kisi"></div><p class="sumber">Suara narator dan tokoh dibuat dengan AI (Supertonic 3).</p></dialog>
+<script src="teks.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),N=TEKS.length,S=12,gb=n=>`hal/${n+1}.webp`,diam=matchMedia('(prefers-reduced-motion:reduce)');
+let h=0,mulai=false,oto=false,gerak=null;
+/* ---------- suara: satu berkas per halaman ---------- */
+const au=new Audio(),kres=new Audio();au.preload='auto';const url={};let minta=0,ingin=false;
+const ambil=n=>url[n]||(url[n]=fetch(`suara/${n}.mp3`).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>URL.createObjectURL(new Blob([b],{type:'audio/mpeg'}))).catch(()=>{delete url[n];return null}));
+ambil('balik').then(u=>{if(u)kres.src=u});kres.volume=.5;
+async function suara(n){const k=++minta;ingin=true;au.pause();tombol();const u=await ambil(n+1);if(k!==minta||!u)return;au.src=u;if(ingin)au.play().catch(()=>{ingin=false;tombol()});if(n+1<N)ambil(n+2)}
+function henti(){ingin=false;au.pause();tombol()}
+au.onended=()=>{ingin=false;tombol();if(oto&&h<N-1)setTimeout(()=>{if(oto&&!ingin&&!gerak)balik(1)},500)};
+au.ontimeupdate=()=>{$('garis').style.width=au.duration?au.currentTime/au.duration*100+'%':0};
+function tombol(){$('putar').innerHTML=ingin?'<svg width="22" height="22" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg>Jeda':'<svg width="22" height="22" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>Dengarkan'}
+/* ---------- kertas yang melengkung ---------- */
+const lem=$('lembar'),R=[];
+{let ind=lem;for(let i=0;i<S;i++){const r=document.createElement('div');r.className='r';r.style.width=i?'100%':100/S+'%';r.style.left=i?'100%':0;r.innerHTML='<b class="dp"><i></i></b><b class="bk"><i></i></b>';ind.append(r);ind=r;R.push(r);r.children[0].style.cssText=`background-size:${S*100}% 100%;background-position:${i/(S-1)*100}% 0`}}
+function sudut(t){ // t: 0 = rata di kanan, 1 = sudah terbalik
+  const lk=Math.sin(Math.PI*t)*(1-2*t)*9;let a=0;
+  R.forEach((r,i)=>{const d=i?-lk:-180*t+lk*(S-1)*.5;a+=d;r.style.transform=`rotateY(${d}deg)`;const g=Math.abs(Math.sin(a*Math.PI/180));r.children[0].firstChild.style.opacity=g*.34;r.children[1].firstChild.style.opacity=.05+g*.25});
+  $('dasar').firstChild.style.opacity=.38*(1-t)*Math.min(1,t*8);lem.style.opacity=t>.9?(1-t)*10:1}
+const gambar=(e,n)=>e.style.backgroundImage=`url(${gb(n)})`;
+function siap(arah){const dpn=arah>0?h:h-1;R.forEach(r=>gambar(r.children[0],dpn));gambar($('dasar'),dpn+1);lem.style.display='block';sudut(arah>0?0:1);gerak={arah,t:arah>0?0:1}}
+function selesai(jadi){const a=gerak.arah;gerak=null;if(jadi)h+=a;gambar($('dasar'),h);lem.style.display='none';$('dasar').firstChild.style.opacity=0;if(jadi)tiba()}
+function jalan(jadi,lama=850){const g=gerak,a=g.t,b=(g.arah>0)===jadi?1:0,t0=performance.now();g.jalan=true;lama*=Math.max(.35,Math.abs(b-a));const f=w=>{const p=Math.min(1,(w-t0)/lama),e=p<.5?2*p*p:1-(2-2*p)**2/2;g.t=a+(b-a)*e;sudut(g.t);p<1?requestAnimationFrame(f):selesai(jadi)};requestAnimationFrame(f)}
+const muat=n=>new Promise(r=>{if(n<0||n>=N)return r();const i=new Image();i.onload=i.onerror=()=>r();i.src=gb(n)});
+async function balik(a){if(gerak||h+a<0||h+a>=N)return;gerak={};await Promise.race([muat(h+a),new Promise(r=>setTimeout(r,2500))]);mulai=true;$('mulai').hidden=true;kres.currentTime=0;kres.play().catch(()=>{});au.pause();if(diam.matches){gerak=null;h+=a;gambar($('dasar'),h);tiba();return}siap(a);jalan(true)}
+function tiba(){info();if(mulai)suara(h);muat(h+1);muat(h+2)}
+function ke(n){if(gerak)return;h=n;mulai=true;$('mulai').hidden=true;gambar($('dasar'),h);tiba()}
+function info(){const t=TEKS[h];if(h)$('mulai').hidden=true;$('nomor').textContent=`${h+1} / ${N}`;$('mundur').disabled=!h;$('maju').disabled=h===N-1;$('garis').style.width=0;$('dasar').setAttribute('aria-label',`Halaman ${h+1}. ${t.j}. ${t.p.join(' ').replace(/<[^>]+>/g,' ')} ${t.a}`);
+  $('tumpuk').style.right=$('tumpuk').style.bottom=-(1+7*(1-h/(N-1)))+'px';$('teks').innerHTML=`<h2>${t.j}</h2>${t.p.map(p=>`<p>${p}</p>`).join('')}${t.a?`<p class="a">${t.a}</p>`:''}`;try{history.replaceState(null,'','#halaman-'+(h+1))}catch(e){}}
+/* ---------- geser dengan jari ---------- */
+const bk=$('buku');let d0=null;
+bk.onpointerdown=e=>{if(e.target.closest('button')||gerak)return;d0={x:e.clientX,y:e.clientY,w:bk.clientWidth,id:e.pointerId}};
+bk.onpointermove=e=>{if(!d0||e.pointerId!==d0.id)return;const dx=e.clientX-d0.x;if(!d0.a){if(Math.abs(dx)<10||Math.abs(dx)<Math.abs(e.clientY-d0.y))return;const a=dx<0?1:-1;if(h+a<0||h+a>=N||gerak||diam.matches){d0=null;return}d0.a=a;bk.setPointerCapture(d0.id);siap(a)}
+  gerak.t=Math.max(0,Math.min(1,(d0.a>0?0:1)-dx/d0.w/1.1));sudut(gerak.t)};
+const lepas=e=>{if(!d0)return;const d=d0;d0=null;if(d.a&&gerak&&!gerak.jalan){const jadi=d.a>0?gerak.t>.18:gerak.t<.82;if(jadi){mulai=true;$('mulai').hidden=true;kres.currentTime=0;kres.play().catch(()=>{});au.pause()}jalan(jadi)}else if(!d.a&&e.type==='pointerup'&&mulai){const r=bk.getBoundingClientRect(),x=(e.clientX-r.left)/r.width;if(x>.8)balik(1);else if(x<.2)balik(-1)}};
+bk.onpointerup=lepas;bk.onpointercancel=lepas;
+/* ---------- tombol ---------- */
+$('mulai').onclick=()=>{mulai=true;$('mulai').hidden=true;suara(h)};
+$('putar').onclick=()=>{mulai=true;$('mulai').hidden=true;if(ingin)henti();else if(au.src&&au.currentTime&&!au.ended){ingin=true;au.play().catch(()=>{});tombol()}else suara(h)};
+$('maju').onclick=()=>balik(1);$('mundur').onclick=()=>balik(-1);
+$('oto').onclick=e=>{oto=!oto;e.currentTarget.setAttribute('aria-pressed',oto);if(oto&&!ingin){mulai=true;$('mulai').hidden=true;suara(h)}};
+$('penuh').onclick=()=>{const e=document.documentElement;document.fullscreenElement?document.exitFullscreen():e.requestFullscreen?.().catch(()=>{})};if(!document.documentElement.requestFullscreen)$('penuh').hidden=true;
+$('daftar').onclick=()=>{henti();$('kisi').innerHTML=TEKS.map((t,i)=>`<button data-n="${i}" ${i===h?'aria-current="true"':''}><img src="${gb(i)}" alt="" loading="lazy">${i+1}. ${i?t.j:'Sampul'}</button>`).join('');$('kisi').querySelectorAll('button').forEach(b=>b.onclick=()=>{$('dlg').close();ke(+b.dataset.n)});$('dlg').showModal()};
+$('tutup').onclick=()=>$('dlg').close();
+addEventListener('keydown',e=>{if($('dlg').open)return;if(e.key==='ArrowRight')balik(1);if(e.key==='ArrowLeft')balik(-1)});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&ingin)henti()});
+$('ring').innerHTML='<i></i>'.repeat(14);
+const hs=()=>{const m=/^#halaman-(\d+)$/.exec(location.hash);return m?Math.min(N,Math.max(1,+m[1]))-1:0};
+addEventListener('hashchange',()=>{if(hs()!==h)ke(hs())});
+window.claude?.hot?.snapshot?.(()=>({h}));
+const awal=d=>{h=Number.isInteger(d?.h)?d.h:hs();gambar($('dasar'),h);info();tombol();muat(h+1);ambil(h+1)};
+window.claude?.hot?.ready?window.claude.hot.ready(awal):awal(window.claude?.hot?.data);
+}
+</script>
+</body>
+</html>
